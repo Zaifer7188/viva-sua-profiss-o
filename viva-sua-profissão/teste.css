@@ -1,0 +1,70 @@
+body {
+ height: 100vh;
+ width: 100%;  /* Altura da tela */
+    display: flex;  /* Ativa Flexbox */
+    justify-content: center;  /* Centraliza horizontalmente */
+    flex-direction:column;
+    align-items: center;  /* Centraliza verticalmente */
+   background-image: url('fundo.jpg');
+    margin: 0;
+}
+
+    header{
+        background-color: rgb(110, 201, 253);
+        color:rgba(5, 138, 255, 0.685);
+        display:flex;
+        justify-content: flex-start;
+        align-items:center;
+        box-shadow: 30px 50px 45px rgb(201, 205, 255);
+        border: 500px;
+        border-radius: 25px; 
+        }
+  
+.container{
+   /* https://www.youtube.com/shorts/JGRlvkOfAPw*/
+   /*https://www.youtube.com/watch?v=-iIan3kXMi0*/
+display:grid;
+display:flex;
+align-items: center;
+justify-items:center;
+align-content: center;
+justify-content: space-around;
+height: 79vh;
+width: 980px;
+flex-wrap: wrap;
+  background-color: rgba(233, 253, 253, 0.842);
+   box-shadow: 50px 60px 65px rgb(192, 196, 253);
+   border:20px;
+   border-radius: 10%;
+    }
+
+.box{
+    background-color:rgba(43, 43, 252, 0.836);
+    color:black;
+    border-radius: 25px;
+    display:flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+     width: 450px;   /* <-- define a mesma largura */
+    min-height: 250px; /* <-- define a mesma altura */
+}
+button{
+    display:block;
+    margin-right: auto;
+    margin-left: auto;
+    width: 120px;
+    height: 40px;
+    border-radius: 25px;
+    background-color:rgb(209, 187, 252);
+    color:rgb(255, 255, 255);
+    box-sizing: border-box;
+    cursor:pointer;
+    transition: tranform 0.3ms ease-in-out;
+    /*https://www.youtube.com/watch?v=V_q2WSx_GY0*/
+}
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 2px black;
+}

@@ -1,0 +1,79 @@
+body {
+ height: 100vh;
+ width: 100%;  /* Altura da tela */
+    display: flex;  /* Ativa Flexbox */
+    justify-content: center;  /* Centraliza horizontalmente */
+    align-items: center;  /* Centraliza verticalmente */
+   background-image: url('fundo.jpg');
+}
+
+.container {
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    background-color: rgba(233, 251, 252, 0.842);
+    padding: 40px;
+    border-radius: 10%; 
+    box-shadow: 25px 20px 20px rgb(201, 205, 255); 
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.box{
+    width: auto;
+    height: auto;
+padding: 105px;
+background-color: cornflowerblue;
+color: rgb(136, 213, 243);
+border-radius: 10%; 
+}
+
+button{
+    display:block;
+    margin-right: auto;
+    margin-left: auto;
+    width: 120px;
+    height: 40px;
+    border-radius: 25px;
+    background-color:rgb(209, 187, 252);
+    color:white;
+    box-sizing: border-box;
+    cursor:pointer;
+    transition: tranform 0.3ms ease-in-out;
+    /*https://www.youtube.com/watch?v=V_q2WSx_GY0*/
+}
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 2px 2px black;
+}
+
+.Sb{
+    display:block;
+    margin-right: auto;
+    margin-left: auto;
+    width: 120px;
+    height: 40px;
+    border-radius: 25px;
+    background-color:rgb(199, 173, 252);
+    color:white;
+    box-sizing:content-box;
+    cursor:pointer;
+    transition: tranform 0.3ms ease-in-out;
+    /*https://www.youtube.com/watch?v=V_q2WSx_GY0*/
+}
+.Sb:hover{
+    transform: scale(1.1);
+}
+
+
+
+footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+
